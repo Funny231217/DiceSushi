@@ -1,5 +1,5 @@
 // このファイルは scripts/fetch-kura-menu.js により自動生成されます。
-// Last updated: 2026-12-02T15:19:55.426Z
+// Last updated: 2026-12-05T01:26:24.500Z
 const KURA_MENU = [
   {
     "id": 1,
