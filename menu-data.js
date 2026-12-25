@@ -1,5 +1,5 @@
 // このファイルは scripts/fetch-kura-menu.js により自動生成されます。
-// Last updated: 2026-12-24T23:17:16.296Z
+// Last updated: 2026-12-25T23:13:59.371Z
 const KURA_MENU = [
   {
     "id": 1,
@@ -647,979 +647,972 @@ const KURA_MENU = [
   },
   {
     "id": 93,
-    "name": "数の子一本羽（一貫）",
-    "price": 190,
-    "calories": 41,
-    "category": "にぎり一貫"
-  },
-  {
-    "id": 94,
     "name": "濃厚チェダーチーズ天にぎり（一貫）",
     "price": 110,
     "calories": 84,
     "category": "にぎり一貫"
   },
   {
-    "id": 95,
+    "id": 94,
     "name": "ねぎまぐろ軍艦",
     "price": 130,
     "calories": 115,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 96,
+    "id": 95,
     "name": "旨だれまぐろ",
     "price": 140,
     "calories": 107,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 97,
+    "id": 96,
     "name": "まぐたく",
     "price": 120,
     "calories": 98,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 98,
+    "id": 97,
     "name": "まぐろユッケ",
     "price": 160,
     "calories": 142,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 99,
+    "id": 98,
     "name": "海鮮ユッケ",
     "price": 120,
     "calories": 122,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 100,
+    "id": 99,
     "name": "いくら",
     "price": 250,
     "calories": 93,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 101,
+    "id": 100,
     "name": "濃厚うに",
     "price": 300,
     "calories": 85,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 102,
+    "id": 101,
     "name": "海鮮うに入り軍艦",
     "price": 180,
     "calories": 93,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 103,
+    "id": 102,
     "name": "海鮮うに入り軍艦（一貫）",
     "price": 110,
     "calories": 47,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 104,
+    "id": 103,
     "name": "かにみそ",
     "price": 160,
     "calories": 86,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 105,
+    "id": 104,
     "name": "かにみそ（一貫）",
     "price": 110,
     "calories": 48,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 106,
+    "id": 105,
     "name": "明太小柱",
     "price": 120,
     "calories": 123,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 107,
+    "id": 106,
     "name": "たらマヨ",
     "price": 120,
     "calories": 127,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 108,
+    "id": 107,
     "name": "かずのこマヨ",
     "price": 140,
     "calories": 146,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 109,
+    "id": 108,
     "name": "あん肝",
     "price": 120,
     "calories": 146,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 110,
+    "id": 109,
     "name": "ツナサラダ",
     "price": 110,
     "calories": 163,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 111,
+    "id": 110,
     "name": "サラダ",
     "price": 110,
     "calories": 178,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 112,
+    "id": 111,
     "name": "シーフードサラダ",
     "price": 120,
     "calories": 141,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 113,
+    "id": 112,
     "name": "えびマヨ",
     "price": 120,
     "calories": 182,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 114,
+    "id": 113,
     "name": "コーン",
     "price": 110,
     "calories": 169,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 115,
+    "id": 114,
     "name": "いかおくら",
     "price": 120,
     "calories": 87,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 116,
+    "id": 115,
     "name": "ほたてひもピリ辛わさび",
     "price": 120,
     "calories": 88,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 117,
+    "id": 116,
     "name": "チャンジャ",
     "price": 120,
     "calories": 98,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 118,
+    "id": 117,
     "name": "納豆",
     "price": 110,
     "calories": 116,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 119,
+    "id": 118,
     "name": "うな玉",
     "price": 180,
     "calories": 129,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 120,
+    "id": 119,
     "name": "鉄火巻",
     "price": 220,
     "calories": 136,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 121,
+    "id": 120,
     "name": "ねぎまぐろ鉄火",
     "price": 130,
     "calories": 155,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 122,
+    "id": 121,
     "name": "きゅうり巻",
     "price": 110,
     "calories": 120,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 123,
+    "id": 122,
     "name": "しんこ巻",
     "price": 120,
     "calories": 141,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 124,
+    "id": 123,
     "name": "かんぴょう巻",
     "price": 110,
     "calories": 149,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 125,
+    "id": 124,
     "name": "納豆一本巻",
     "price": 110,
     "calories": 160,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 126,
+    "id": 125,
     "name": "明太きゅうり昆布巻",
     "price": 130,
     "calories": 72,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 127,
+    "id": 126,
     "name": "さばしそ昆布巻",
     "price": 130,
     "calories": 85,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 128,
+    "id": 127,
     "name": "まぐたく手巻（一貫）",
     "price": 120,
     "calories": 59,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 129,
+    "id": 128,
     "name": "えび天手巻（一貫）",
     "price": 180,
     "calories": 113,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 130,
+    "id": 129,
     "name": "いなり",
     "price": 110,
     "calories": 117,
     "category": "ぐんかん・細巻"
   },
   {
-    "id": 131,
+    "id": 130,
     "name": "7種の魚介 醤油らーめん（味玉有り）",
     "price": 540,
     "calories": 286,
     "category": "サイドメニュー"
   },
   {
-    "id": 132,
+    "id": 131,
     "name": "7種の魚介 醤油らーめん（味玉無し）",
     "price": 480,
     "calories": 259,
     "category": "サイドメニュー"
   },
   {
-    "id": 133,
+    "id": 132,
     "name": "7種の魚介 濃厚味噌らーめん（味玉有り）",
     "price": 540,
     "calories": 285,
     "category": "サイドメニュー"
   },
   {
-    "id": 134,
+    "id": 133,
     "name": "7種の魚介 濃厚味噌らーめん（味玉無し）",
     "price": 480,
     "calories": 258,
     "category": "サイドメニュー"
   },
   {
-    "id": 135,
+    "id": 134,
     "name": "胡麻香る担々麺",
     "price": 540,
     "calories": 423,
     "category": "サイドメニュー"
   },
   {
-    "id": 136,
+    "id": 135,
     "name": "天然だしうどん",
     "price": 250,
     "calories": 227,
     "category": "サイドメニュー"
   },
   {
-    "id": 137,
+    "id": 136,
     "name": "きつねうどん",
     "price": 500,
     "calories": 292,
     "category": "サイドメニュー"
   },
   {
-    "id": 138,
+    "id": 137,
     "name": "貝出汁うどん（はまぐり）",
     "price": 530,
     "calories": 210,
     "category": "サイドメニュー"
   },
   {
-    "id": 139,
+    "id": 138,
     "name": "えび天うどん",
     "price": 530,
     "calories": 274,
     "category": "サイドメニュー"
   },
   {
-    "id": 140,
+    "id": 139,
     "name": "純味噌汁",
     "price": 170,
     "calories": 32,
     "category": "サイドメニュー"
   },
   {
-    "id": 141,
+    "id": 140,
     "name": "純赤だし",
     "price": 170,
     "calories": 43,
     "category": "サイドメニュー"
   },
   {
-    "id": 142,
+    "id": 141,
     "name": "あさり入り 味噌汁",
     "price": 280,
     "calories": 42,
     "category": "サイドメニュー"
   },
   {
-    "id": 143,
+    "id": 142,
     "name": "あさり入り 赤だし",
     "price": 280,
     "calories": 52,
     "category": "サイドメニュー"
   },
   {
-    "id": 144,
+    "id": 143,
     "name": "あおさ入り 味噌汁",
     "price": 280,
     "calories": 51,
     "category": "サイドメニュー"
   },
   {
-    "id": 145,
+    "id": 144,
     "name": "あおさ入り 赤だし",
     "price": 280,
     "calories": 62,
     "category": "サイドメニュー"
   },
   {
-    "id": 146,
+    "id": 145,
     "name": "くら出汁",
     "price": 170,
     "calories": 20,
     "category": "サイドメニュー"
   },
   {
-    "id": 147,
+    "id": 146,
     "name": "熟成まぐろ(シャリなし)",
     "price": 200,
     "calories": 37,
     "category": "サイドメニュー"
   },
   {
-    "id": 148,
+    "id": 147,
     "name": "サーモン(シャリなし)",
     "price": 200,
     "calories": 54,
     "category": "サイドメニュー"
   },
   {
-    "id": 149,
+    "id": 148,
     "name": "ゆず塩かつおたたき(シャリなし)",
     "price": 200,
     "calories": 48,
     "category": "サイドメニュー"
   },
   {
-    "id": 150,
+    "id": 149,
     "name": "魚介ユッケ",
     "price": 260,
     "calories": 136,
     "category": "サイドメニュー"
   },
   {
-    "id": 151,
+    "id": 150,
     "name": "特製茶碗蒸し",
     "price": 250,
     "calories": 67,
     "category": "サイドメニュー"
   },
   {
-    "id": 152,
+    "id": 151,
     "name": "フカヒレあんかけ茶碗蒸し",
     "price": 430,
     "calories": 82,
     "category": "サイドメニュー"
   },
   {
-    "id": 153,
+    "id": 152,
     "name": "カリーヴルスト",
     "price": 240,
     "calories": 165,
     "category": "サイドメニュー"
   },
   {
-    "id": 154,
+    "id": 153,
     "name": "ダウードバシャ",
     "price": 240,
     "calories": 183,
     "category": "サイドメニュー"
   },
   {
-    "id": 155,
+    "id": 154,
     "name": "ロパビエハ",
     "price": 240,
     "calories": 49,
     "category": "サイドメニュー"
   },
   {
-    "id": 156,
+    "id": 155,
     "name": "紫キャベツの酢漬け",
     "price": 120,
     "calories": 24,
     "category": "サイドメニュー"
   },
   {
-    "id": 157,
+    "id": 156,
     "name": "彩り野菜のピクルス",
     "price": 120,
     "calories": 24.8,
     "category": "サイドメニュー"
   },
   {
-    "id": 158,
+    "id": 157,
     "name": "えびブロッコリーサラダ",
     "price": 120,
     "calories": 59.3,
     "category": "サイドメニュー"
   },
   {
-    "id": 159,
+    "id": 158,
     "name": "黒ごま豆乳ぷりん",
     "price": 120,
     "calories": 60.3,
     "category": "サイドメニュー"
   },
   {
-    "id": 160,
+    "id": 159,
     "name": "海藻サラダ",
     "price": 120,
     "calories": 12.7,
     "category": "サイドメニュー"
   },
   {
-    "id": 161,
+    "id": 160,
     "name": "沖縄もずく",
     "price": 120,
     "calories": 40.9,
     "category": "サイドメニュー"
   },
   {
-    "id": 162,
+    "id": 161,
     "name": "【山形産ハーブ鶏使用】チキンサラダ",
     "price": 120,
     "calories": 36,
     "category": "サイドメニュー"
   },
   {
-    "id": 163,
+    "id": 162,
     "name": "優しいトマト",
     "price": 120,
     "calories": 9.6,
     "category": "サイドメニュー"
   },
   {
-    "id": 164,
+    "id": 163,
     "name": "まぐろ 野菜包み",
     "price": 130,
     "calories": 35.7,
     "category": "サイドメニュー"
   },
   {
-    "id": 165,
+    "id": 164,
     "name": "サーモン 野菜包み",
     "price": 130,
     "calories": 47.2,
     "category": "サイドメニュー"
   },
   {
-    "id": 166,
+    "id": 165,
     "name": "くらポテト",
     "price": 200,
     "calories": 211,
     "category": "サイドメニュー"
   },
   {
-    "id": 167,
+    "id": 166,
     "name": "くらポテト メガ",
     "price": 380,
     "calories": 422,
     "category": "サイドメニュー"
   },
   {
-    "id": 168,
+    "id": 167,
     "name": "浜ちゃん愛しの酸辣湯ポテト",
     "price": 500,
     "calories": 230,
     "category": "サイドメニュー"
   },
   {
-    "id": 169,
+    "id": 168,
     "name": "酸辣湯シーズニング(浜田粉)",
     "price": 100,
     "calories": null,
     "category": "サイドメニュー"
   },
   {
-    "id": 170,
+    "id": 169,
     "name": "ハッシュドポテト",
     "price": 150,
     "calories": 203,
     "category": "サイドメニュー"
   },
   {
-    "id": 171,
+    "id": 170,
     "name": "ミニころチキン",
     "price": 160,
     "calories": 141,
     "category": "サイドメニュー"
   },
   {
-    "id": 172,
+    "id": 171,
     "name": "ポテチキ",
     "price": 350,
     "calories": 373,
     "category": "サイドメニュー"
   },
   {
-    "id": 173,
+    "id": 172,
     "name": "オニオンリング",
     "price": 180,
     "calories": 137,
     "category": "サイドメニュー"
   },
   {
-    "id": 174,
+    "id": 173,
     "name": "大盛り オニオンリング",
     "price": 350,
     "calories": 422,
     "category": "サイドメニュー"
   },
   {
-    "id": 175,
+    "id": 174,
     "name": "とうもろこしのかき揚げ",
     "price": 180,
     "calories": 212,
     "category": "サイドメニュー"
   },
   {
-    "id": 176,
+    "id": 175,
     "name": "大盛り とうもろこしのかき揚げ",
     "price": 360,
     "calories": 494,
     "category": "サイドメニュー"
   },
   {
-    "id": 177,
+    "id": 176,
     "name": "くらチキ",
     "price": 280,
     "calories": 198,
     "category": "サイドメニュー"
   },
   {
-    "id": 178,
+    "id": 177,
     "name": "なんこつ唐揚げ",
     "price": 280,
     "calories": 150,
     "category": "サイドメニュー"
   },
   {
-    "id": 179,
+    "id": 178,
     "name": "唐揚げスイートチリソース",
     "price": 380,
     "calories": 231,
     "category": "サイドメニュー"
   },
   {
-    "id": 180,
+    "id": 179,
     "name": "ザクザク唐揚げ",
     "price": 380,
     "calories": 368,
     "category": "サイドメニュー"
   },
   {
-    "id": 181,
+    "id": 180,
     "name": "えびと季節の天ぷら盛合せ",
     "price": 380,
     "calories": 239,
     "category": "サイドメニュー"
   },
   {
-    "id": 182,
+    "id": 181,
     "name": "くら出汁 水餃子",
     "price": 280,
     "calories": 180,
     "category": "サイドメニュー"
   },
   {
-    "id": 183,
+    "id": 182,
     "name": "濃厚えびグラタン",
     "price": 350,
     "calories": 122,
     "category": "サイドメニュー"
   },
   {
-    "id": 184,
+    "id": 183,
     "name": "しろくまのほかほかコーンスープ",
     "price": 380,
     "calories": 209,
     "category": "サイドメニュー"
   },
   {
-    "id": 185,
+    "id": 184,
     "name": "ノンアルコールビール",
     "price": 490,
     "calories": 27,
     "category": "サイドメニュー"
   },
   {
-    "id": 186,
+    "id": 185,
     "name": "スーパードライ(生)",
     "price": 590,
     "calories": 160,
     "category": "サイドメニュー"
   },
   {
-    "id": 187,
+    "id": 186,
     "name": "マルエフ(生)",
     "price": 590,
     "calories": 156,
     "category": "サイドメニュー"
   },
   {
-    "id": 188,
+    "id": 187,
     "name": "冷酒無添蔵",
     "price": 680,
     "calories": 200,
     "category": "サイドメニュー"
   },
   {
-    "id": 189,
-    "name": "越乃雪椿 無添蔵 秋限定",
+    "id": 188,
+    "name": "越乃雪椿 無添蔵",
     "price": 780,
     "calories": 204,
     "category": "サイドメニュー"
   },
   {
-    "id": 190,
+    "id": 189,
     "name": "ハイボール",
     "price": 490,
     "calories": 69,
     "category": "サイドメニュー"
   },
   {
-    "id": 191,
+    "id": 190,
     "name": "スノードームタルト",
     "price": 520,
     "calories": 177,
     "category": "デザート"
   },
   {
-    "id": 192,
+    "id": 191,
     "name": "濃厚ガトーショコラ",
     "price": 380,
     "calories": 259,
     "category": "デザート"
   },
   {
-    "id": 193,
+    "id": 192,
     "name": "いちごショートケーキ",
     "price": 300,
     "calories": 99,
     "category": "デザート"
   },
   {
-    "id": 194,
+    "id": 193,
     "name": "リラックマのだららんタイムの飲むプリン",
     "price": 500,
     "calories": 378,
     "category": "デザート"
   },
   {
-    "id": 195,
+    "id": 194,
     "name": "ノエルチョコミルク",
     "price": 330,
     "calories": 255,
     "category": "デザート"
   },
   {
-    "id": 196,
+    "id": 195,
     "name": "クラシックパンケーキ",
     "price": 380,
     "calories": 271,
     "category": "デザート"
   },
   {
-    "id": 197,
+    "id": 196,
     "name": "カステラ",
     "price": 150,
     "calories": 101,
     "category": "デザート"
   },
   {
-    "id": 198,
+    "id": 197,
     "name": "エクレア",
     "price": 150,
     "calories": 115,
     "category": "デザート"
   },
   {
-    "id": 199,
+    "id": 198,
     "name": "別腹ちょこっとザクザクチョコパフェ",
     "price": 310,
     "calories": 110,
     "category": "デザート"
   },
   {
-    "id": 200,
+    "id": 199,
     "name": "【グアテマラ産】コーヒーゼリー",
     "price": 150,
     "calories": 48,
     "category": "デザート"
   },
   {
-    "id": 201,
+    "id": 200,
     "name": "感動のぷりん",
     "price": 230,
     "calories": 190,
     "category": "デザート"
   },
   {
-    "id": 202,
+    "id": 201,
     "name": "コーヒータルト",
     "price": 240,
     "calories": 214,
     "category": "デザート"
   },
   {
-    "id": 203,
+    "id": 202,
     "name": "カットパイン",
     "price": 210,
     "calories": 43,
     "category": "デザート"
   },
   {
-    "id": 204,
+    "id": 203,
     "name": "完熟アップルマンゴー",
     "price": 390,
     "calories": 88,
     "category": "デザート"
   },
   {
-    "id": 205,
+    "id": 204,
     "name": "チョコレート（カカオ80％）",
     "price": 120,
     "calories": 54,
     "category": "デザート"
   },
   {
-    "id": 206,
+    "id": 205,
     "name": "ミルキーミルクレープ",
     "price": 330,
     "calories": 272,
     "category": "デザート"
   },
   {
-    "id": 207,
+    "id": 206,
     "name": "ミルクレープ",
     "price": 330,
     "calories": 230,
     "category": "デザート"
   },
   {
-    "id": 208,
+    "id": 207,
     "name": "チョコケーキ",
     "price": 200,
     "calories": 107,
     "category": "デザート"
   },
   {
-    "id": 209,
+    "id": 208,
     "name": "チーズケーキ",
     "price": 200,
     "calories": 81,
     "category": "デザート"
   },
   {
-    "id": 210,
+    "id": 209,
     "name": "プリンタルト",
     "price": 200,
     "calories": 156,
     "category": "デザート"
   },
   {
-    "id": 211,
+    "id": 210,
     "name": "大学芋スティック",
     "price": 130,
     "calories": 176,
     "category": "デザート"
   },
   {
-    "id": 212,
+    "id": 211,
     "name": "大盛り おいもＤＥホイップ",
     "price": 260,
     "calories": 383,
     "category": "デザート"
   },
   {
-    "id": 213,
+    "id": 212,
     "name": "京わらびもち",
     "price": 130,
     "calories": 137,
     "category": "デザート"
   },
   {
-    "id": 214,
+    "id": 213,
     "name": "たっぷりわらびもち",
     "price": 280,
     "calories": 494,
     "category": "デザート"
   },
   {
-    "id": 215,
+    "id": 214,
     "name": "くらだんご みたらし",
     "price": 160,
     "calories": 141,
     "category": "デザート"
   },
   {
-    "id": 216,
+    "id": 215,
     "name": "バター餅",
     "price": 380,
     "calories": 225,
     "category": "デザート"
   },
   {
-    "id": 217,
+    "id": 216,
     "name": "濃厚バニラアイス",
     "price": 190,
     "calories": 84,
     "category": "デザート"
   },
   {
-    "id": 218,
+    "id": 217,
     "name": "チョコアイス",
     "price": 190,
     "calories": 42,
     "category": "デザート"
   },
   {
-    "id": 219,
+    "id": 218,
     "name": "巨峰シャーベット",
     "price": 190,
     "calories": 53,
     "category": "デザート"
   },
   {
-    "id": 220,
+    "id": 219,
     "name": "夢のふわ雪® 豊潤いちご",
     "price": 440,
     "calories": 130,
     "category": "デザート"
   },
   {
-    "id": 221,
+    "id": 220,
     "name": "塩せんべいうすやき",
     "price": 240,
     "calories": 138,
     "category": "デザート"
   },
   {
-    "id": 222,
+    "id": 221,
     "name": "醬油せんべいうすやき",
     "price": 240,
     "calories": 123,
     "category": "デザート"
   },
   {
-    "id": 223,
+    "id": 222,
     "name": "【無添】コーラ",
     "price": 250,
     "calories": 108,
     "category": "デザート"
   },
   {
-    "id": 224,
+    "id": 223,
     "name": "ぶどうサイダー",
     "price": 250,
     "calories": 62,
     "category": "デザート"
   },
   {
-    "id": 225,
+    "id": 224,
     "name": "オレンジ",
     "price": 180,
     "calories": 75,
     "category": "デザート"
   },
   {
-    "id": 226,
+    "id": 225,
     "name": "りんご",
     "price": 180,
     "calories": 82,
     "category": "デザート"
   },
   {
-    "id": 227,
+    "id": 226,
     "name": "宇治抹茶入り緑茶",
     "price": 160,
     "calories": 3,
     "category": "デザート"
   },
   {
-    "id": 228,
+    "id": 227,
     "name": "乳酸菌ウォーター",
     "price": 160,
     "calories": 76,
     "category": "デザート"
   },
   {
-    "id": 229,
+    "id": 228,
     "name": "プレミアホット珈琲",
     "price": 150,
     "calories": 28,
     "category": "デザート"
   },
   {
-    "id": 230,
+    "id": 229,
     "name": "プレミアアイス珈琲",
     "price": 150,
     "calories": 36,
     "category": "デザート"
   },
   {
-    "id": 231,
+    "id": 230,
     "name": "プレミアホットラテ",
     "price": 200,
     "calories": 83,
     "category": "デザート"
   },
   {
-    "id": 232,
+    "id": 231,
     "name": "プレミアアイスラテ",
     "price": 210,
     "calories": 92,
